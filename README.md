@@ -27,6 +27,9 @@ Filipino sports fans are naturally emotional and engaged. They cheer loudly, deb
 This does not mean every fan should bet on every game. It means that when a bettor chooses a match carefully, the experience can feel more immersive. A basketball game that might have been background entertainment suddenly becomes something worth tracking from the first quarter to the final buzzer.
 
 For Filipino bettors, the strongest pull is often the feeling of being “inside” the game. A wager makes every possession more meaningful.
+<div align="center">
+<img width="288" height="512" alt="Bybet-app" src="https://github.com/user-attachments/assets/f6ec3ece-355e-419e-802f-cd6bca883d91" />
+</div>
 
 ## Live Betting Adds Another Layer
 
@@ -35,9 +38,6 @@ Pre-game betting already creates excitement, but live betting makes the experien
 This can be exciting because odds move with the match. If a team starts slow but begins to recover, the market may shift. If a football team dominates possession but has not scored yet, bettors may see a possible opportunity. If a basketball favorite is down early but still looks composed, the live market can become interesting.
 
 The **bybet game** experience becomes stronger when bettors understand that live betting is about timing, not rushing. It rewards players who can read momentum instead of reacting to every loud moment.
-<div align="center">
-<img width="288" height="512" alt="Bybet-app" src="https://github.com/user-attachments/assets/f6ec3ece-355e-419e-802f-cd6bca883d91" />
-</div>
 
 ## What Bettors Should Watch During Live Sports
 
